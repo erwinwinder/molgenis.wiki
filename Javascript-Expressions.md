@@ -1,0 +1,2 @@
+## Introduction
+Javascript expressions can be used to define mappings between datasets in the molgenis datamapper and for the 'expression' and 'validationExpression' columns of the EMX 'attributes' tab.

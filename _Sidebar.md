@@ -7,4 +7,6 @@
     * [[R-project API v1]]
   * Customization
     * [[Custom entity report]]
+  * [[Javascript Expressions]]
+
 

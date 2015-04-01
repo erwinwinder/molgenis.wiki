@@ -93,13 +93,62 @@ None
 `$('myDateAttribute').age()`
 
 # <a name="map"></a>map
-Returns the age in years if the value is a date.
+Uses a lookup table to map the a value to another.
 
 **Syntax**  
-`age()`  
+`$('gender').map({key_1:value_1[, key_i:value_i[, ...]]})`  
+
+**Parameters**  
+_key_i_, the value to be mapped.  
+_value_i_, the value to map to. 
+
+**Example**  
+`$('gender').map({1:'Male', 2:'Female'})`  
+
+# <a name="eq"></a>eq
+Returns if left operand value is equal to right operand value. If either parameters are null, then false is returned. Values must be of type string, int, long or decimal.
+
+**Syntax**  
+`eq(value)`  
+
+**Parameters**  
+_value_, the value to compare to.
+
+**Example**  
+`$('myAttribute').eq($('anotherAttribute'))`
+
+# <a name="isNull"></a>isNull
+Returns true if the value is null.
+
+**Syntax**  
+`isNull()`  
 
 **Parameters**  
 None
 
 **Example**  
-`$('myDateAttribute').age()`
+`$('myAttribute').isNull()`
+
+# <a name="not"></a>not
+Returns the contrary of a boolean value.
+
+**Syntax**  
+`not()`  
+
+**Parameters**  
+None
+
+**Example**  
+`$('myBooleanAttribute').not()`
+
+# <a name="or"></a>or
+Returns the logically or between the lefthand boolean operand and the righthand boolean operand.
+
+**Syntax**  
+`or(value)`  
+
+**Parameters**  
+_value_, boolean expression.
+
+**Example**  
+`$('myBooleanAttribute').or($('anotherBooleanAttribute'))`

@@ -164,3 +164,39 @@ _value_, the Value to be compared to.
 
 **Example**  
 `$('myAttribute').gt($('anotherAttribute'))`
+
+# <a name="lt"></a>lt
+Returns if left operand value is less than right operand value. The operands must be either be of int, long or decimal type.
+
+**Syntax**  
+`lt(value)`  
+
+**Parameters**  
+_value_, the Value to be compared to.
+
+**Example**  
+`$('myAttribute').lt($('anotherAttribute'))`
+
+# <a name="ge"></a>ge
+Returns if left operand value is greater than or equal to right operand value. The operands must be either be of int, long or decimal type.
+
+**Syntax**  
+`ge(value)`  
+
+**Parameters**  
+_value_, the Value to be compared to.
+
+**Example**  
+`$('myAttribute').ge($('anotherAttribute'))`
+
+# <a name="le"></a>le
+Returns if left operand value is less than or equal to the right operand value. The operands must be either be of int, long or decimal type.
+
+**Syntax**  
+`le(value)`  
+
+**Parameters**  
+_value_, the Value to be compared to.
+
+**Example**  
+`$('myAttribute').le($('anotherAttribute'))`

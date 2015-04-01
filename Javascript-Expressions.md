@@ -152,3 +152,15 @@ _value_, boolean expression.
 
 **Example**  
 `$('myBooleanAttribute').or($('anotherBooleanAttribute'))`
+
+# <a name="gt"></a>gt
+Returns if left operand value is greater than right operand value. The operands must be either be of int, long or decimal type.
+
+**Syntax**  
+`gt(value)`  
+
+**Parameters**  
+_value_, the Value to be compared to.
+
+**Example**  
+`$('myAttribute').gt($('anotherAttribute'))`

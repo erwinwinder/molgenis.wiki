@@ -18,22 +18,21 @@ Methods from this API return an object to which a method can be directly applied
 |Name|Description|
 |----|------------|
 |[$](#dollar)|Returns the attribute value of the current entity.|
-|[[value]]|Returns the javascript value of the expression.|
-|[[pow]]|Returns the value raised to the power of the operand.|
-|[[div]]|Returns result of first operand value divided by second operand value.|
-|[[age]]|Returns the age if the value is a date|
-|[[map]]|Uses a lookup table to map ta value to another|
-|[[eq]]|Returns if left operand value is equal to right operand value.|
-|[[isNull]]|Returns true if the value is `null`.|
-|[[not]]|Returns the logically not of the left operand value.|
-|[[or]]|Returns the logically or of the left operand value and the right operand value.|
-|[[gt]]|Returns if left operand value is greater than right operand value.|
-|[[lt]]|Returns if left operand value is lower than right operand value.|
-|[[ge]]|Returns if left operand value is greater equal than right operand value.|
-|[[le]]|Returns if left operand value is lower equal than right operand value.|
+|[value](#value)|Returns the javascript value of the expression.|
+|[pow](#pow)|Returns the value raised to the power of the operand.|
+|[div](#div)|Returns result of first operand value divided by second operand value.|
+|[age](#age)|Returns the age if the value is a date|
+|[map](#map)|Uses a lookup table to map ta value to another|
+|[eq](#eq)|Returns if left operand value is equal to right operand value.|
+|[isNull](#isNull)|Returns true if the value is `null`.|
+|[not](#not)|Returns the logically not of the left operand value.|
+|[or](#or)|Returns the logically or of the left operand value and the right operand value.|
+|[gt](#gt)|Returns if left operand value is greater than right operand value.|
+|[lt](#lt)|Returns if left operand value is lower than right operand value.|
+|[ge](#ge)|Returns if left operand value is greater equal than right operand value.|
+|[le](#le)|Returns if left operand value is lower equal than right operand value.|
 
-### <a name="dollar"></a> $
----
+# <a name="dollar"></a> $
 Returns the attribute value of the current entity.
   
 **Syntax**  
@@ -43,4 +42,64 @@ Returns the attribute value of the current entity.
 _attributeName_, the name of the attribute where to retrieve the value for.
   
 **Example**  
-`$('myattribute')`
+`$('myAttribute')`
+  
+# <a name="value"></a>value
+Returns the javascript value from the expression.  
+
+**Syntax**  
+`value()`  
+
+**Parameters**  
+None  
+
+**Example**  
+`$('myAttribute').value()`
+
+# <a name="pow"></a>pow
+Returns the value raised to the power of the argument. 
+
+**Syntax**  
+`pow(power)`  
+
+**Parameters**  
+_power_, the power to raise the value to.  
+
+**Example**  
+`$('myAttribute').pow(2)`
+
+# <a name="div"></a>div
+Returns result of first operand value divided by second operand value. The operands must be either be of integer or decimal type. The result of the div operations is always of decimal type.
+
+**Syntax**  
+`div(value)`  
+
+**Parameters**  
+_value_, he right operand Value.  
+
+**Example**  
+`$('myAttribute').div($('anotherAttribute'))`
+
+# <a name="age"></a>age
+Returns the age in years if the value is a date.
+
+**Syntax**  
+`age()`  
+
+**Parameters**  
+None
+
+**Example**  
+`$('myDateAttribute').age()`
+
+# <a name="map"></a>map
+Returns the age in years if the value is a date.
+
+**Syntax**  
+`age()`  
+
+**Parameters**  
+None
+
+**Example**  
+`$('myDateAttribute').age()`

@@ -144,6 +144,7 @@ Optional columns:
 * abstract : indicate if data can be provided for this entity (abstract entities are only used for data modeling purposes but cannot accept data)
 * description : free text description of the entity
 * tags : ability to tag the data referring to the tags sections, described below
+* validationExpression : javascript validation expression. See for a syntax description the section Javascript Expressions
 
 ### 'Packages' Options
 Required columns:

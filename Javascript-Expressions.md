@@ -17,7 +17,7 @@ Methods from this API return an object to which a method can be directly applied
 ## Methods
 |Name|Description|
 |----|------------|
-|[[$]]|Returns the attribute value of the current entity.|
+|[$](#dollar)|Returns the attribute value of the current entity.|
 |[[value]]|Returns the javascript value of the expression.|
 |[[pow]]|Returns the value raised to the power of the operand.|
 |[[div]]|Returns result of first operand value divided by second operand value.|
@@ -31,3 +31,16 @@ Methods from this API return an object to which a method can be directly applied
 |[[lt]]|Returns if left operand value is lower than right operand value.|
 |[[ge]]|Returns if left operand value is greater equal than right operand value.|
 |[[le]]|Returns if left operand value is lower equal than right operand value.|
+
+### <a name="dollar"></a> $
+---
+Returns the attribute value of the current entity.
+  
+**Syntax**  
+`$(attributeName)`
+  
+**Parameters**  
+_attributeName_, the name of the attribute where to retrieve the value for.
+  
+**Example**  
+`$('myattribute')`
